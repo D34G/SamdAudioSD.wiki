@@ -1,6 +1,6 @@
 # Welcome to the SamdAudioSD wiki!
 
-== Introduction ==
+## Introduction
 In the Player.ino file you will see an example that covers all relevant functions and procedures related to this library.  If you are not using a Class D amplifier with the Shutdown Pin (SD) then comment out the lines of code related to 'selectShutdownPin(shutdownPin)' and 'setShutdownPinState(pinState)' to avoid unintended behavior.  A video and picture filled, fun fantastic tutorial is coming soon!
 
 == Available Functions ==
