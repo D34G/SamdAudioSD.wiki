@@ -181,6 +181,7 @@ Examples for wiring SPI controlled digital potentiometers:
 -- https://www.arduino.cc/en/Tutorial/LibraryExamples/DigitalPotControl  
 -- https://www.electroschematics.com/learn-use-digital-potentiometers/  
 -- http://www.learningaboutelectronics.com/Articles/MCP4131-digital-potentiometer-circuit.php  
+-- http://matthewcmcmillan.blogspot.com/2014/03/arduino-using-digital-potentiometers.html  
   
 Examples for wiring SPI controlled SD card:  
 -- https://alexlubbock.com/micro-sd-adapter-esp8266-esp32  
